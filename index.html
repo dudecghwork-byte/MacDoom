@@ -1,27 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta charset="UTF-8">
-<title>DOOM</title>
-<style>
-  html,body{margin:0;width:100%;height:100%;background:#000;overflow:hidden}
-  canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;image-rendering:pixelated;background:#000;outline:none}
-  #msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font:16px monospace;pointer-events:none}
-</style>
+<meta http-equiv="refresh" content="0; url=MainSpeare.html">
 </head>
-<body>
-<div id="msg">Loading DOOM…</div>
-<canvas id="c" tabindex="0"></canvas>
-<script>
-  var Module = {
-    arguments: ['-iwad', 'DOOM.WAD'],
-    canvas: document.getElementById('c'),
-    postRun: [function(){ document.getElementById('msg').remove(); }],
-    printErr: console.warn, print: console.log
-  };
-  window.addEventListener('load', () => window.focus());
-  window.addEventListener('click', () => window.focus());
-</script>
-<script src="doom.js"></script>
-</body>
+<body></body>
 </html>
