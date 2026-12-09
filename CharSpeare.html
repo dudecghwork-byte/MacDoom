@@ -1,0 +1,512 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Character Info</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="Images/CrownDagger.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<img src="Images/blood-drip.png" class="blood-drip">
+
+<div class="header">
+    <ul>
+        <li><a href="MainSpeare.html">Home</a></li>
+        <li><a href="EventSpeare.html">Main Events</a></li>
+    </ul>
+</div>
+
+<div class="title">
+    <h1>Info</h1>
+</div>
+
+<div class="header1">
+    <ul>
+        <li><a class="active" href="CharSpeare.html">Character Info</a></li>
+        <li><a href="ThemeSpeare.html">Theme</a></li>
+    </ul>
+</div>
+
+<div class="content">
+
+
+    <div class="characters">
+
+        <img src="Images/Macbeth.jpg" class="portraits">
+
+        <div class="text-box">
+            <img src="Images/Paper.jpg" class="paper">
+
+            <div class="paper-text">
+                <h2>Macbeth</h2>
+                <h1>- Former king of Scots, and Thane of Glamis and Cawdor</h1>
+                <h1>- Responsible for killing the former king, Duncan</h1>
+                <h1>- Influenced by the three sisters when they promised him power and fame</h1>
+                <h1>- Killed by Macduff, who helps Malcolm reclaim his royalty</h1>
+            </div>
+        </div>
+
+    </div>
+
+  
+    <div class="characters">
+
+        <img src="Images/lady-macbeth.jpg" class="portraits">
+
+        <div class="text-box">
+            <img src="Images/Paper.jpg" class="paper">
+
+            <div class="paper-text">
+                <h2>Lady Macbeth</h2>
+                <h1>- Macbeth's wife</h1>
+                <h1>- Influences Macbeth to murder King Duncan after hearing the Sister's prophecy</h1>
+                <h1>- controls the actions of Macbeth throughout the story</h1>
+                <h1>- Eventually becomes overwhelmed by guilt and ends her life</h1>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="characters">
+
+        <img src="Images\324957894.jpg" class="portraits">
+
+        <div class="text-box">
+            <img src="Images/Paper.jpg" class="paper">
+
+            <div class="paper-text">
+                <h2>Banquo</h2>
+                <h1>- Loyal friend to Macbeth and Scottish General (noble)</h1>
+                <h1>- Listens to the Sister's prophecy, and becomes suspicious of Macbeth after Duncan's murder</h1>
+                <h1>- His sons are destined to become kings </h1>
+                <h1>- He haunts macbeth at a banquet, telling him that he knows that he killed him</h1>
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <div class="characters">
+
+        <img src="Images\Macduff_Profile.webp" class="portraits">
+
+        <div class="text-box">
+            <img src="Images/Paper.jpg" class="paper">
+
+            <div class="paper-text">
+                <h2>Macduff</h2>
+                <h1>- Thane of Fife under king duncan</h1>
+                <h1>- First to doubt the lies macbeth tells everyone</h1>
+                <h1>- Flees to england with Duncan's sons, and gathers an army in england to fight macbeth</h1>
+                <h1>- ends up killing macbeth and restoring order to Scotland under the rule of Duncan's son Malcom</h1>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="characters">
+
+        <img src="Images\Malcolm_Chase.gif" class="portraits">
+
+        <div class="text-box">
+            <img src="Images/Paper.jpg" class="paper">
+
+            <div class="paper-text">
+                <h2>Malcom</h2>
+                <h1>- Heir to the throne, and was crowned king after Macbeth was killed</h1>
+                <h1>- Son of King Duncan</h1>
+                <h1>- Represents true leadership and loyalty to Scotland, unlike Macbeth</h1>
+                <h1>- Leads a siege on Macbeth's castle at Dunsinane, alongside English commander Swiard and MacDuff</h1>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="characters">
+
+        <img src="Images\Y-2QX5z0_400x400.webp" class="portraits">
+
+        <div class="text-box">
+            <img src="Images/Paper.jpg" class="paper">
+
+            <div class="paper-text">
+                <h2>King Duncan</h2>
+                <h1>- Original King of Scots, before Macbeth</h1>
+                <h1>- Killed by Macbeth, and his guards are framed for his death</h1>
+                <h1>- Father of Duncan, who is later crowned king</h1>
+                <h1>- His death disrupts the "Divine Right of Kings" and natural order</h1>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="characters">
+
+        <img src="Images\The_Three_Witches_in_Macbeth.jpg" class="portraits">
+
+        <div class="text-box">
+            <img src="Images/Paper.jpg" class="paper">
+
+            <div class="paper-text">
+                <h2>Three Sisters</h2>
+                <h1>- First appeared to Macbeth and Banquo after the battle against the norwegians </h1>
+                <h1>- Represents fate and the supernatural through their prophecies</h1>
+                <h1>- Initiates Macbeth's drive for power and riches</h1>
+                <h1>- Manipulates Macbeth to bring corruption and chaos to Scotland</h1>
+            </div>
+        </div>
+
+    </div>
+</div>
+<div class="flashlight"></div>
+
+<style>
+
+.flashlight {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+
+    background: radial-gradient(
+        ellipse 210px 190px at var(--x, 50%) var(--y, 50%),
+        rgba(255, 170, 65, 0.16) 35%,
+        rgba(255, 170, 65, 0.16) 35%,
+        rgba(0, 0, 0, 0.48) 70%,
+        rgba(0, 0, 0, 0.885) 100%
+    );
+}
+
+.flashlight::after {
+    content: "";
+    position: absolute;
+
+    left: var(--x, 50%);
+    top: var(--y, 50%);
+
+    width: 280px;
+    height: 340px;
+
+    transform: translate(50%, 50%);
+
+    background: radial-gradient(
+        ellipse,
+        rgba(133, 59, 3, 0.22) 70%,
+        rgba(238, 172, 7, 0.12) 70%,
+        transparent 0%
+    );
+
+    filter: blur(18px);
+    animation: torchFlicker 0.19s infinite alternate;
+}
+
+@keyframes torchFlicker {
+    0% {
+        opacity: 0.7;
+        transform: translate(-50%, -50%) scale(0.95);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.08);
+    }
+
+    100% {
+        opacity: 0.8;
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+
+body {
+    background-image: url("Images/StoneWall.jpg");
+    background-repeat: repeat;
+    margin: 0;
+}
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    pointer-events: none;
+    z-index: 999;
+}
+
+.title {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.title h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 75px;
+    font-weight: 450;
+    color: white;
+    margin-top: -3px;
+    text-align: center;
+}
+::-webkit-scrollbar {
+    display: none;
+}
+.header {
+    position: absolute;
+    top: 15px;
+    left: 0;
+    width: 50%;
+    z-index: 3;
+}
+
+.header ul {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 60px;
+}
+
+.header1 {
+    position: absolute;
+    top: 15px;
+    right: 0;
+    width: 50%;
+    z-index: 3;
+}
+
+.header1 ul {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 60px;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 4px;
+    font-family: 'Cinzel', serif;
+    font-weight: 400;
+}
+
+li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 10px 12px;
+    text-decoration: none;
+    font-size: 21px;
+    transition: 0.25s;
+    white-space: nowrap;
+}
+
+li a:hover {
+    border-radius: 17px;
+    font-size: 17.4px;
+}
+
+
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 150px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.characters {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 400px;
+    width: 100%;
+}
+
+
+#doom-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#doom-overlay iframe {
+    width: 90vw;
+    height: 85vh;
+    border: none;
+}
+
+#close-doom {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    z-index: 1000000;
+    background: black;
+    color: white;
+    border: 1px solid white;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+
+.portraits {
+    height: 350px;
+    width: 350px;
+    object-fit: cover;
+    border-radius: 30px;
+    transition: transform 0.4s ease;
+
+}
+
+.portraits:hover {
+    transform: scale(1.2);
+}
+
+.text-box {
+    position: relative;
+    width: 550px;
+    height: 300px;
+    z-index: 2;
+    transform: rotate(-3deg) scale(1);
+    transition: transform 0.4s ease;
+}
+
+.text-box:hover {
+    transform: rotate(0deg) scale(1.1);
+}
+
+.paper {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+.paper-text {
+    position: absolute;
+    top: 20px;
+    left: 35px;
+    width: 85%;
+    z-index: 2;
+    color: #30251A;
+    font-family: 'Cinzel', serif;
+    text-align: center;
+    pointer-events: none;
+}
+
+h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #30251A;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+h1 {
+    text-align: left;
+    font-family: 'Cinzel', serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: rgb(0, 0, 0);
+    margin-top: 8px;
+    z-index: 3;
+}
+
+
+.blood-drip {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 750px;
+    z-index: 2;
+    pointer-events: none;
+}
+canvas{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;background:#000}
+#doom-overlay iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+</style>
+<script>
+const flashlight = document.querySelector(".flashlight");
+
+let mouseX = window.innerWidth / 2;
+let mouseY = window.innerHeight / 2;
+
+let currentX = mouseX;
+let currentY = mouseY;
+
+document.addEventListener("mousemove", (e) => {
+    mouseX = e.clientX;
+    mouseY = e.clientY;
+});
+
+function animateTorch() {
+
+    currentX += (mouseX - currentX) * 0.12;
+    currentY += (mouseY - currentY) * 0.2;
+
+    flashlight.style.setProperty("--x", currentX + "px");
+    flashlight.style.setProperty("--y", currentY + "px");
+
+    requestAnimationFrame(animateTorch);
+}
+
+animateTorch();
+</script>
+<script>
+    let typedText = "";
+
+document.addEventListener("keydown", (event) => {
+    
+    if (event.ctrlKey || event.altKey || event.metaKey) return;
+
+    typedText += event.key.toLowerCase();
+
+    
+    typedText = typedText.slice(-4);
+
+    if (typedText === "doom") {
+        launchDoom();
+        typedText = "";
+    }
+});
+
+function launchDoom() {
+    
+    if (document.getElementById("doom-overlay")) return;
+
+    const overlay = document.createElement("div");
+    overlay.id = "doom-overlay";
+
+        overlay.innerHTML = `
+        <button id="close-doom">✕</button>
+        <iframe src="doom/index.html"></iframe>
+    `;
+
+    document.body.appendChild(overlay);
+    overlay.querySelector("iframe").focus();
+
+    document.getElementById("close-doom").onclick = () => {
+        overlay.remove();
+    };
+}
+</script>
+</body>
+</style>
+</html>
